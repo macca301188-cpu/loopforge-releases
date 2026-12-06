@@ -1,0 +1,16 @@
+{
+ "app": "LoopForge",
+ "version": "1.2.1",
+ "file": "LoopForge-Setup-1.2.1.exe",
+ "sha256": "a5fb29092818e482a53b3781a83a574c28df78e6968c864cf573a7a43403e1ad",
+ "size": 135833715,
+ "parts": [
+  "LoopForge-setup.part0",
+  "LoopForge-setup.part1",
+  "LoopForge-setup.part2",
+  "LoopForge-setup.part3",
+  "LoopForge-setup.part4",
+  "LoopForge-setup.part5"
+ ],
+ "notes": "LoopForge now updates itself online. When a new version is out, a bar appears at the top with Update now."
+}
